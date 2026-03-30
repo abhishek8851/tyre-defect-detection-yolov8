@@ -1,0 +1,7 @@
+
+train: /home/abhishek/Downloads/Main_Combine_DataSet/split_data/train
+val: /home/abhishek/Downloads/Main_Combine_DataSet/split_data/val
+test: /home/abhishek/Downloads/Main_Combine_DataSet/split_data/test
+
+nc: 2
+names: ['Bulg','cuts']
